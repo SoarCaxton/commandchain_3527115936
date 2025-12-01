@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>CommandChain指令打包</name>
+    <directory>commandchain</directory>
+    <id>3527115936</id>
+    <description>
+	Allows players to bundle multiple console commands into a new command for easy management and execution.  
+	Command format:  
+	[h3]@name command1 $ command2 $ ... $ commandN [/h3] 
+		Bundles commands command1, command2, ..., commandN into a command named `name`; Deletes command `name` if no command parameters are provided; Overwrites if command `name` already exists.  
+	[h3]@@name[/h3]  
+		Executes all commands in the bundle `name` sequentially.  
+	[h3]@+name command1 $ command2 $ ... $ commandN [/h3] 
+		Appends commands command1, command2, ..., commandN to existing bundle `name`, or creates it if `name` doesn't exist.  
+	[h3]@*name command[/h3]  
+		Appends a single command `command` to existing bundle `name`, or creates it if `name` doesn't exist. The command can include `$` symbols.
+	[h3]@$[/h3]  
+		Clears all custom commands.  
+	[h3]#name[/h3]  
+		Displays the contents of command bundle `name`.  
+	[h3]#&lt;&lt;[/h3]  
+		Stores all current in-game custom commands as a mod save file.  
+	[h3]#&gt;&gt;[/h3]  
+    Loads all custom commands from the mod save file, overwriting the current in-game custom command set. Displays existing custom commands in the current set.  
+
+	[hr][/hr]
+
+	允许玩家将多个控制台指令打包成一个新的指令，方便管理和执行。
+	指令格式：
+	[h3]@name command1 $ command2 $ ... $ commandN [/h3]
+		将指令command1, command2, ..., commandN打包成一个名为name的指令; 若没有指令参数，则删除指令name; 若指令name已存在，则覆盖之。
+	[h3]@@name[/h3]
+		按顺序执行指令包name中的所有指令。
+	[h3]@+name command1 $ command2 $ ... $ commandN [/h3]
+		将指令command1, command2, ..., commandN添加到已存在的指令name中，若指令name不存在则创建之。
+	[h3]@*name command[/h3]
+		将一条指令command添加到已存在的指令name中，若指令name不存在则创建之。此时command中可以包含$符号。
+	[h3]@$[/h3]
+		清空所有自定义指令。
+	[h3]#name[/h3]
+		查看指令包name的内容。
+	[h3]#&lt;&lt;[/h3]
+		将当前游戏中的所有自定义指令存储为模组存档。
+	[h3]#&gt;&gt;[/h3]
+		从模组存档中加载所有自定义指令，覆盖当前游戏的自定义指令集。并显示当前指令集中已存在的自定义指令。
+	</description>
+    <version>1.1</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Tweaks"/>
+</metadata>
